@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sachin Mehta — I Turn Ideas Into Shipped Apps
+# 👋 Hi, I'm Sachin Mehta — I Turn Ideas Into Apps
 
 **Independent Android Developer** building apps end-to-end — architecture → build → Play Store — not just code that compiles.
 
