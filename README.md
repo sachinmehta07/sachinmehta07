@@ -1,54 +1,58 @@
-# 👋 Hi, I'm Sachin : Transforming Ideas into Apps
+# 👋 Hi, I'm Sachin Mehta — I Turn Ideas Into Shipped Apps
 
-🚀 Software Engineer | Kotlin + Jetpack + MVVM | Building apps that solve real-world problems  
-🎯 Mission: Build usable, scalable apps that help millions — not just write code that compiles  
+**Independent Android Developer** building apps end-to-end — architecture → build → Play Store — not just code that compiles.
+
+🎯 **Mission:** *"Solve real everyday problems with zero clutter — simple, fast, and private tools designed to get things done."* That's the philosophy behind everything I ship at [Builtfirst Labs](https://builtfirstlabs.com).
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+</p>
 
 ---
 
 ### 🛠️ What I Do
 
-I learn by building — from small modules to full-scale apps.
+I learn by shipping, not by tutorial-hopping. Every project below went from idea → architecture → real users, solo:
 
-- 📱 Created **5+ production-ready apps** on the Play Store with **50K+ installs**
-- 🔍 Deep-dived into **Jetpack libraries**, MVVM architecture, and performance tuning
-- ⚙️ Experienced with RESTful APIs, Firebase, Room DB, Glide, and more
-- 🧪 Practicing Clean Architecture, Dependency Injection, and modular builds
+- 📱 **End-to-end ownership** — I design, build, test, and publish to production myself: Play Console setup, closed testing, release management, all of it.
+- 🔒 **Offline-first & secure by default** — local-first data layers (Room, DataStore) with encryption at rest (SQLCipher) built in from day one, not bolted on later.
+- 📊 **Product sense, not just code** — I instrument onboarding and conversion funnels (Firebase Analytics) so decisions are backed by data, not guesses.
 
 ---
-
-### Currently Working / Learning  : 
-| Project | What it Solves | Tech |
-|--------|----------------|------|
-| [Sector Insight] | Helping users discover better stock sectors to invest in, based on market trends |Gemini AI, Kotlin, MVVM, Retrofit, LiveData |
 
 ### 🚀 Featured Projects
 
-| Project | What it Solves | Tech |
-|--------|----------------|------|
-| [Amazing Wallpaper](https://play.google.com/store/apps/details?id=com.yttechnolab.amazingwallpaper) | 10K+ users browse and download HD/4K wallpapers smoothly | Glide, REST API, 
-| [AstroTalk](https://github.com/sachinmehta07/Astrotalk) | Video astrology consultation app using secure Jitsi integration | Java, Firebase Auth, Jitsi API |
-| [Digital Passport Photo Maker](https://play.google.com/store/apps/details?id=digitalyttechnolab.passport.photomaker) | Auto-generates passport photos with background selection | Bitmap, Canvas, Image Caching |
+| Project | What It Solves | Tech Stack | Link |
+| --- | --- | --- | --- |
+| **EzyMember** | 100% offline membership manager for small businesses (gyms, salons, tuition centers) — replaces paper registers and one-by-one WhatsApp reminders with a 3-click flow | Kotlin · Jetpack Compose · MVVM · Room · WorkManager · SQLCipher | [▶ Play Store](https://play.google.com/store/apps/details?id=com.builtfirst.ezymember&hl=en_IN) |
+| **AstroTalk** | Consultation-platform prototype built to master real-time video calling, Firebase auth, and Android app architecture | Java · Firebase · Jitsi API · Android SDK | [🔗 Repo](https://github.com/sachinmehta07/Astrotalk) |
 
 ---
 
-### 🔬 Current Learning Zone
+### 🧰 Tech Stack
 
-- ✅ Clean MVVM + Offline Caching + Coroutines
-- ✅ Jetpack Compose (UI)
-- 🔄 Hilt, Paging3, and modular scalable codebases
-- 🧠 Problem-solving via DSA and system design basics
-
----
-
-### 🤝 Let’s Connect
-
-I’m seeking opportunities to collaborate with product-first teams who care about **impact** over just features.
-
-📫 [mehtasachin53922@gmail.com](mailto:mehtasachin53922@gmail.com)  
-🔗 [LinkedIn](https://linkedin.com/in/sachin-m-315a85171)
+**Languages:** Kotlin · Java · XML · SQL
+**Frameworks & Libraries:** Jetpack Compose · Room · WorkManager · DataStore · Firebase (Auth, Crashlytics, Analytics)
+**Tools:** Android Studio · Git & GitHub · Google Play Console · Google Drive API
+**Core Concepts:** MVVM · MVC · REST APIs · OOP · Data Structures & Algorithms · Offline-First Architecture
 
 ---
 
-> I don’t just follow tutorials — I build with intention.  
-> I don’t just code — I solve real problems.
+### 🤝 Let's Connect
 
+I'm looking to join a product-first team that cares about **impact over just features**.
+
+<p>
+  <a href="mailto:mehtasachin53922@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://linkedin.com/in/sachin-m-315a85171"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://builtfirstlabs.com"><img src="https://img.shields.io/badge/Builtfirst_Labs-000000?style=flat-square" alt="Builtfirst Labs"/></a>
+</p>
+
+---
+
+> I don't just follow tutorials — I build with intention.
+> I don't just code — I solve real problems.
